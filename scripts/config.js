@@ -2,7 +2,7 @@
 window.VELTHORA_CONFIG = {
   serverName: "VELTHORA",
   serverTagline: "BEDROCK SURVIVAL NETWORK",
-  apiBaseUrl: "", // Example: https://api.example.com (no trailing slash)
+  apiBaseUrl: "https://velthora-smp.onrender.com", // Example: https://api.example.com (no trailing slash)
   serverAddress: "modbyhansel.mcpack",
   serverPort: 19132,
   currencySymbol: "$",
