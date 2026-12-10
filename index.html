@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b101a">
+  <meta name="description" content="Join Velthora, a Bedrock survival network built around community and economy.">
+  <title>Home | Velthora</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/pages/home.css">
+
+  <script src="scripts/config.js"></script>
+  <script src="scripts/common.js" defer></script>
+  <script src="scripts/pages/home.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Velthora home">
+      <span class="brand-mark"><span>V</span></span>
+      <span><span data-server-name>VELTHORA</span><small data-server-tagline>BEDROCK SURVIVAL NETWORK</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button"
+      aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="leaderboards.html">Leaderboards</a>
+        <a href="players.html">Players</a>
+        <a href="shop.html">Shop</a>
+        <a href="auctions.html">Auctions</a>
+        <a href="guilds.html">Guilds</a>
+        <a href="about.html">About</a>
+        <a href="statistics.html">Statistics</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+
+    <a class="header-join" href="index.html#connect">Join server ↗</a>
+  </header>
+
+  <main>
+    <section class="home-hero page-shell" id="home">
+      <div class="home-copy">
+        <div class="eyebrow"><span class="live-dot"></span><span id="serverStatus">STATUS NOT CONNECTED</span> / MINECRAFT BEDROCK</div>
+        <h1>YOUR LEGACY<br>BEGINS <em>HERE.</em></h1>
+        <p>Build your empire, make your fortune, and leave your mark on Velthora. A survival world where every choice shapes your story.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#connect">Join Velthora ↗</a>
+          <a class="button button-secondary" href="leaderboards.html">Explore rankings</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="onlinePlayers">—</strong><span>PLAYERS ONLINE</span></div>
+          <div><strong>26.60+</strong><span>BEDROCK EDITION</span></div>
+          <div><strong>PLAYER-DRIVEN</strong><span>ECONOMY</span></div>
+        </div>
+      </div>
+
+      <div class="home-art" role="img" aria-label="Abstract purple moon over a fantasy mountain landscape">
+        <div class="art-moon"></div>
+        <div class="art-ring"></div>
+        <div class="art-mountain back"></div>
+        <div class="art-mountain front"></div>
+        <div class="art-caption">THE WORLD OF VELTHORA <span>EXPLORE · TRADE · THRIVE</span></div>
+      </div>
+    </section>
+
+    <div class="home-ticker">BUILD YOUR LEGACY <b>✦</b> RULE YOUR WORLD <b>✦</b> MAKE YOUR FORTUNE <b>✦</b> BUILD YOUR LEGACY</div>
+
+    <section class="page-shell home-features section">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">THE EXPERIENCE / 01</div>
+          <h2>MAKE YOUR <em>MARK.</em></h2>
+          <p>A survival network shaped by its players.</p>
+        </div>
+      </div>
+
+      <div class="card-grid">
+        <article class="info-card"><div class="card-icon">◈</div><h3>Player Economy</h3><p>Earn money, trade with others, and build your fortune through in-game progression.</p></article>
+        <article class="info-card"><div class="card-icon">⌂</div><h3>Build & Protect</h3><p>Claim your territory and create a place worth calling home.</p></article>
+        <article class="info-card"><div class="card-icon">⚔</div><h3>Compete & Progress</h3><p>Climb the rankings, master jobs, and make a name for yourself.</p></article>
+      </div>
+    </section>
+
+    <section class="page-shell connect-banner" id="connect">
+      <div class="eyebrow">YOUR NEXT ADVENTURE / 02</div>
+      <h2>THE WORLD IS WAITING.</h2>
+      <p>Join the Velthora Bedrock community and start building your legacy.</p>
+      <div class="server-connect">
+        <div><span>SERVER ADDRESS</span><strong id="serverAddress">Set your address in config.js</strong></div>
+        <button class="button button-secondary" id="copyAddress" type="button">COPY ADDRESS</button>
+      </div>
+      <p class="server-port">PORT <strong id="serverPort">19132</strong></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><span>V</span></span>
+      <span><span data-server-name>VELTHORA</span><small data-server-tagline>BEDROCK SURVIVAL NETWORK</small></span>
+    </a>
+    <span>BUILD YOUR LEGACY. RULE YOUR WORLD.</span>
+    <span>© <span data-year></span> VELTHORA</span>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+

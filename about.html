@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b101a">
+  <meta name="description" content="Learn about the Velthora Bedrock survival network.">
+  <title>About | Velthora</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/pages/about.css">
+
+  <script src="scripts/config.js"></script>
+  <script src="scripts/common.js" defer></script>
+  <script src="scripts/pages/about.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Velthora home">
+      <span class="brand-mark"><span>V</span></span>
+      <span><span data-server-name>VELTHORA</span><small data-server-tagline>BEDROCK SURVIVAL NETWORK</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button"
+      aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="leaderboards.html">Leaderboards</a>
+        <a href="players.html">Players</a>
+        <a href="shop.html">Shop</a>
+        <a href="auctions.html">Auctions</a>
+        <a href="guilds.html">Guilds</a>
+        <a href="about.html" class="active" aria-current="page">About</a>
+    </nav>
+
+    <a class="header-join" href="index.html#connect">Join server ↗</a>
+  </header>
+
+  <main>
+    <section class="page-shell page-hero">
+      <div class="eyebrow">THE STORY / 06</div>
+      <h1 class="page-title">WELCOME TO <em>VELTHORA.</em></h1>
+      <p class="page-description">A Bedrock survival network built around progression, community, creativity, and a connected player economy.</p>
+    </section>
+
+    <section class="page-shell section about-layout">
+      <div class="about-main panel">
+        <div class="panel-header">OUR PRINCIPLES</div>
+        <div class="about-content">
+          <article><span>01</span><div><h2>Build your legacy.</h2><p>Create, explore, and shape a world through your own decisions.</p></div></article>
+          <article><span>02</span><div><h2>Prosper together.</h2><p>Trade, collaborate, and take part in a player-focused economy.</p></div></article>
+          <article><span>03</span><div><h2>Play with purpose.</h2><p>Progress through challenges, jobs, achievements, and community goals.</p></div></article>
+        </div>
+      </div>
+      <aside class="about-side">
+        <div class="eyebrow">SERVER DETAILS</div>
+        <h2>BEDROCK<br><em>SURVIVAL.</em></h2>
+        <p>Designed for Minecraft Bedrock Dedicated Server.</p>
+        <p class="notice">Server address and community links will be published here once configured.</p>
+        <a class="button button-primary" href="index.html#connect">Join the server ↗</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><span>V</span></span>
+      <span><span data-server-name>VELTHORA</span><small data-server-tagline>BEDROCK SURVIVAL NETWORK</small></span>
+    </a>
+    <span>BUILD YOUR LEGACY. RULE YOUR WORLD.</span>
+    <span>© <span data-year></span> VELTHORA</span>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+

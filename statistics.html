@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b101a">
+  <meta name="description" content="A live overview of the Velthora network, economy activity, and player progression.">
+  <title>Statistics | Velthora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/pages/statistics.css">
+  <script src="scripts/config.js"></script>
+  <script src="scripts/common.js" defer></script>
+  <script src="scripts/pages/statistics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark"><span>V</span></span><span><span data-server-name>VELTHORA</span><small data-server-tagline>BEDROCK SURVIVAL NETWORK</small></span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="leaderboards.html">Leaderboards</a><a href="players.html">Players</a><a href="shop.html">Shop</a><a href="auctions.html">Auctions</a><a href="guilds.html">Guilds</a><a href="statistics.html" class="active" aria-current="page">Statistics</a><a href="admin.html" >Admin</a>
+    </nav>
+    <a class="header-join" href="index.html#connect">Join server ↗</a>
+  </header>
+  <main>
+    <section class="page-shell page-hero"><div class="eyebrow">VELTHORA / STATISTICS</div><h1 class="page-title">STATISTICS <em>OVERVIEW.</em></h1><p class="page-description">A live overview of the Velthora network, economy activity, and player progression.</p></section>
+    <section class="page-shell section"><div class="metric-grid"><article class="metric-card"><span>PLAYERS ONLINE</span><strong id="statOnline">—</strong></article><article class="metric-card"><span>REGISTERED PLAYERS</span><strong id="statPlayers">—</strong></article><article class="metric-card"><span>ECONOMY BALANCE</span><strong id="statBalance">—</strong></article><article class="metric-card"><span>ACTIVE LISTINGS</span><strong id="statAuctions">—</strong></article></div><div class="section-heading" style="margin-top:38px"><div><div class="eyebrow">NETWORK / LIVE DATA</div><h2>SERVER <em>ACTIVITY.</em></h2><p id="statsUpdated">Waiting for API connection.</p></div></div><div class="panel" style="padding:22px"><p class="data-note">Statistics are populated from the connected server backend. No sample values are displayed as real server data.</p></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark"><span>V</span></span><span><span data-server-name>VELTHORA</span><small data-server-tagline>BEDROCK SURVIVAL NETWORK</small></span></a><span>BUILD YOUR LEGACY. RULE YOUR WORLD.</span><span>© <span data-year></span> VELTHORA</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
