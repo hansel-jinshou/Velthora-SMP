@@ -1,0 +1,2 @@
+/* Page-specific styles: auctions */
+.auction-card{display:flex;min-height:190px;flex-direction:column;padding:21px;border:1px solid var(--border);background:linear-gradient(145deg,var(--surface-raised),var(--surface))}.auction-card .auction-symbol{margin-bottom:20px;color:var(--accent);font-size:28px}.auction-card h3{margin:0 0 8px;font-family:var(--font-heading);font-size:15px}.auction-card p{margin:3px 0;color:var(--muted);font-size:10px}.auction-card .auction-price{margin-top:auto;padding-top:15px;color:var(--accent);font-weight:700;font-size:13px}

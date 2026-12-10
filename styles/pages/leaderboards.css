@@ -1,0 +1,2 @@
+/* Page-specific styles: leaderboards */
+.leaderboard-toolbar{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:18px}.leaderboard-toolbar select{min-width:190px}.leaderboard-table .stat-value{color:var(--accent);font-variant-numeric:tabular-nums;font-weight:700}.leaderboard-table .player-name{font-weight:700}@media(max-width:520px){.leaderboard-toolbar{align-items:stretch;flex-direction:column}.leaderboard-toolbar select{width:100%}}
