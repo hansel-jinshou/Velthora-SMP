@@ -1,0 +1,10 @@
+/* Public website settings. Keep secrets out of this file. */
+window.VELTHORA_CONFIG = {
+  serverName: "VELTHORA",
+  serverTagline: "BEDROCK SURVIVAL NETWORK",
+  apiBaseUrl: "", // Example: https://api.example.com (no trailing slash)
+  serverAddress: "modbyhansel.mcpack",
+  serverPort: 19132,
+  currencySymbol: "$",
+  refreshIntervalMs: 30000
+};
